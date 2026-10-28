@@ -16,6 +16,7 @@ public static void main  (String[] args ){
         } else {
             System.out.println("The input string is not a palindrome.");
         }
+        
     in.close();
 }
    
